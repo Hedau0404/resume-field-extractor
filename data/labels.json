@@ -1,0 +1,318 @@
+{
+    "resume_01.pdf": {
+        "name": "Anaisha Parvati",
+        "email": "hello@reallygreatsite.com",
+        "experience_years": 5.0,
+        "skills": [
+            "Communication",
+            "Leadership"
+        ]
+    },
+    "resume_02.pdf": {
+        "name": "Rahul Banappagouda Patil",
+        "email": "rahulbpatil913@gmail.com",
+        "experience_years": 1.0,
+        "skills": [
+            "Agile",
+            "Docker",
+            "FastAPI",
+            "Git",
+            "Java",
+            "JavaScript",
+            "Python",
+            "Scrum",
+            "SQL"
+        ]
+    },
+    "resume_03.pdf": {
+        "name": "B Dinesh",
+        "email": "dinesh20073@gmail.com",
+        "experience_years": 0.3,
+        "skills": [
+            "Agile",
+            "AWS",
+            "Django",
+            "Docker",
+            "FastAPI",
+            "Flask",
+            "Git",
+            "JavaScript",
+            "NumPy",
+            "Pandas",
+            "Python",
+            "React",
+            "SQL",
+            "TensorFlow",
+            "TypeScript"
+        ]
+    },
+    "resume_04.pdf": {
+        "name": "Shagun Songara",
+        "email": "songarashagun@gmail.com",
+        "experience_years": 0.5,
+        "skills": [
+            "AWS",
+            "C",
+            "C++",
+            "Deep Learning",
+            "Docker",
+            "FastAPI",
+            "Git",
+            "JavaScript",
+            "Node.js",
+            "Python",
+            "PyTorch",
+            "React",
+            "TypeScript"
+        ]
+    },
+    "resume_05.pdf": {
+        "name": "Rajsekhar Singha Roy",
+        "email": "royrajsekhar.is@gmail.com",
+        "experience_years": 0.6,
+        "skills": [
+            "AWS",
+            "C",
+            "C++",
+            "FastAPI",
+            "Git",
+            "JavaScript",
+            "Node.js",
+            "Python",
+            "React",
+            "SQL"
+        ]
+    },
+    "resume_06.pdf": {
+        "name": "Abhinav Singh",
+        "email": "abhinavsingh717073@gmail.com",
+        "experience_years": 0.75,
+        "skills": [
+            "AWS",
+            "C",
+            "C++",
+            "CSS",
+            "Docker",
+            "FastAPI",
+            "JavaScript",
+            "Kubernetes",
+            "Linux",
+            "Node.js",
+            "Python",
+            "React",
+            "SQL",
+            "TypeScript"
+        ]
+    },
+    "resume_07.pdf": {
+        "name": "Shashank Tomar",
+        "email": "shashanktomar912@gmail.com",
+        "experience_years": 0.75,
+        "skills": [
+            "AWS",
+            "C",
+            "C++",
+            "CSS",
+            "Docker",
+            "FastAPI",
+            "Git",
+            "JavaScript",
+            "Kubernetes",
+            "Linux",
+            "Node.js",
+            "Python",
+            "PyTorch",
+            "React",
+            "SQL",
+            "TypeScript"
+        ]
+    },
+    "resume_08.pdf": {
+        "name": "Viraj Shah",
+        "email": "virajshah177@gmail.com",
+        "experience_years": 0.75,
+        "skills": [
+            "C",
+            "C++",
+            "FastAPI",
+            "Git",
+            "Java",
+            "JavaScript",
+            "Linux",
+            "Node.js",
+            "Python",
+            "React",
+            "TypeScript"
+        ]
+    },
+    "resume_09.pdf": {
+        "name": "Kevin Shah",
+        "email": "kevinshah3008@gmail.com",
+        "experience_years": 0.5,
+        "skills": [
+            "C",
+            "C++",
+            "Git",
+            "Google Cloud",
+            "Java",
+            "Linux",
+            "Python",
+            "PyTorch",
+            "React",
+            "SQL",
+            "TensorFlow"
+        ]
+    },
+    "resume_10.pdf": {
+        "name": "Aditya Narayan Barmola",
+        "email": "adibarmola@gmail.com",
+        "experience_years": 0.0,
+        "skills": [
+            "C",
+            "C++",
+            "Docker",
+            "FastAPI",
+            "Git",
+            "JavaScript",
+            "Node.js",
+            "Python",
+            "SQL",
+            "TypeScript"
+        ]
+    },
+    "resume_11.pdf": {
+        "name": "Batthini Jaswanth Sai",
+        "email": "jaswanthcyber@gmail.com",
+        "experience_years": 0.0,
+        "skills": [
+            "C",
+            "CSS",
+            "Django",
+            "Docker",
+            "FastAPI",
+            "Git",
+            "Java",
+            "JavaScript",
+            "Linux",
+            "Node.js",
+            "Python",
+            "React",
+            "SQL"
+        ]
+    },
+    "resume_12.pdf": {
+        "name": "Richard Sanchez",
+        "email": "hello@reallygreatsite.com",
+        "experience_years": 3.0,
+        "skills": [
+            "Communication",
+            "Leadership",
+            "Project Management"
+        ]
+    },
+    "resume_13.pdf": {
+        "name": "Om Navle",
+        "email": "omnavle06@gmail.com",
+        "experience_years": 0.0,
+        "skills": [
+            "CSS",
+            "Docker",
+            "FastAPI",
+            "Git",
+            "Java",
+            "JavaScript",
+            "Linux",
+            "Node.js",
+            "NumPy",
+            "Pandas",
+            "Python",
+            "React",
+            "Scikit-learn",
+            "TypeScript"
+        ]
+    },
+    "resume_14.pdf": {
+        "name": "Richard Sanchez",
+        "email": "hello@reallygreatsite.com",
+        "experience_years": 3.0,
+        "skills": [
+            "Communication",
+            "Leadership",
+            "Project Management"
+        ]
+    },
+    "resume_15.pdf": {
+        "name": "Olivia Sanchez",
+        "email": "hello@reallygreatsite.com",
+        "experience_years": 7.0,
+        "skills": []
+    },
+    "resume_16.pdf": {
+        "name": "Olivia Sanchez",
+        "email": "hello@reallygreatsite.com",
+        "experience_years": 5.5,
+        "skills": []
+    },
+    "resume_17.pdf": {
+        "name": "Vansh Sharma",
+        "email": "vanshsh2327@gmail.com",
+        "experience_years": 0.0,
+        "skills": [
+            "Agile",
+            "C",
+            "C++",
+            "Git",
+            "JavaScript",
+            "Node.js",
+            "Scrum",
+            "SQL"
+        ]
+    },
+    "resume_18.pdf": {
+        "name": "Syed Junaid Ali",
+        "email": "syedjunaidali790@gmail.com",
+        "experience_years": 0.3,
+        "skills": [
+            "AWS",
+            "CSS",
+            "Docker",
+            "Git",
+            "Node.js",
+            "React",
+            "TypeScript"
+        ]
+    },
+    "resume_19.pdf": {
+        "name": "Mohit Ramesh",
+        "email": "mohitramesh.work@gmail.com",
+        "experience_years": 0.55,
+        "skills": [
+            "CSS",
+            "Django",
+            "FastAPI",
+            "Git",
+            "HTML",
+            "Machine Learning",
+            "Python",
+            "SQL"
+        ]
+    },
+    "resume_20.pdf": {
+        "name": "Mohamed Aamir",
+        "email": "mdaamir.g@gmail.com",
+        "experience_years": 0.25,
+        "skills": [
+            "AWS",
+            "C",
+            "C++",
+            "Docker",
+            "FastAPI",
+            "Flask",
+            "Git",
+            "Java",
+            "JavaScript",
+            "Python",
+            "SQL"
+        ]
+    }
+}
